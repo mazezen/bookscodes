@@ -1,0 +1,7 @@
+add_executable(stack_linked.out stack_linked.c)
+add_executable(stack_array.out stack_array.c)
+add_executable(queue_array.out queue_array.c)
+add_executable(queue_linkedlist.out queue_linkedlist.c)
+add_executable(queue_arraylist.out queue_arraylist.c)
+add_executable(deque_linkedlist.out deque_linkedlist.c)
+add_executable(deque_array.out deque_array.c)

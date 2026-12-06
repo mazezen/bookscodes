@@ -1,0 +1,5 @@
+add_executable(selection_sort.out selection_sort.c)
+add_executable(bubble_sort.out bubble_sort.c)
+add_executable(insertion_sort.out insertion_sort.c)
+add_executable(quick_sort.out quick_sort.c)
+add_executable(bucket_sort.out bucket_sort.c)
