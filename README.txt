@@ -13,4 +13,5 @@ BOOKS CODES
 * 5. practice-c-cpp                                   *
 * 6. rust-cookbook-codes                              *
 * 7. scripts                                          *
+* 8. ailearning
 *******************************************************
