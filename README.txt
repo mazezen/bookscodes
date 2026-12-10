@@ -6,13 +6,14 @@ BOOKS CODES
 *******************************************************
 
 *******************************************************
-* 1. assembly-codes                                   *
-* 2. design-pattern                                   *
-* 3. k8s-tutorial                                     *
-* 4. practice-algorithm                               *
-* 5. practice-c-cpp                                   *
-* 6. rust-cookbook-codes                              *
-* 7. scripts                                          *
-* 8. ailearning
-* 9. <<Head First PHP&Mysql>>
+*  1. assembly-codes                                   *
+*  2. design-pattern                                   *
+*  3. k8s-tutorial                                     *
+*  4. practice-algorithm                               *
+*  5. practice-c-cpp                                   *
+*  6. rust-cookbook-codes                              *
+*  7. scripts                                          *
+*  8. ailearning                                       *
+*  9. <<Head First PHP&Mysql>>                         *
+*  10. <<MySQL Crash Course>>  MySQL必知必会            *
 *******************************************************
