@@ -11,11 +11,12 @@ BOOKS CODES
 *  3. k8s-tutorial                                     
 *  4. practice-algorithm                               
 *  5. practice-c-cpp                                   
-*  6. rust-cookbook-codes                              
-*  7. scripts                                          
-*  8. ailearning                                       
-*  9. <<Head First PHP&Mysql>>                         
-*  10. <<MySQL Crash Course>>  MySQL必知必会           
-*  11. <<Python编程从入门到实践>> 第三版                   
-*  12. One Library A Day - Python                                       
+*  6. practice-python                                   
+*  7. rust-cookbook-codes                              
+*  8. scripts                                          
+*  9. ailearning                                       
+*  10. <<Head First PHP&Mysql>>                         
+*  11. <<MySQL Crash Course>>  MySQL必知必会           
+*  12. <<Python编程从入门到实践>> 第三版                   
+*  13. One Library A Day - Python                                       
 *******************************************************
