@@ -20,4 +20,5 @@ BOOKS CODES
 *  12. <<Python编程从入门到实践>> 第三版                   
 *  13. One Library A Day - Python                                       
 *  14. 《Elasticsearch 权威指南》                                       
+*  15. fastapi-app  https://fastapi.tiangolo.com/tutorial/                                      
 *******************************************************
