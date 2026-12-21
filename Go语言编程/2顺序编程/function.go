@@ -1,0 +1,13 @@
+package main
+
+import "fmt"
+
+func myFunc(args ...int) {
+	for _, arg := range args {
+		fmt.Println(arg)
+	}
+}
+
+func main() {
+	myFunc(1, 2, 3, 4)
+}

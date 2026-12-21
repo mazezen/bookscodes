@@ -1,0 +1,3 @@
+module github.com/mazezen/golanguageprogram/chapter3
+
+go 1.27.5
