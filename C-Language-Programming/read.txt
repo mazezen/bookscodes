@@ -1,0 +1,67 @@
+系统: MacOS M1
+shell: bash
+
+1. 查看当前已经安装的编译器与版本
+cc --version
+clang --version
+gcc --version
+
+
+2. 查看实际二进制路径(确认是系统 Command Line Tools 还是 Homebrew):
+which -a cc clang gcc
+
+
+3. 查看更详细的编译配置与目标平台
+clang -v
+
+
+4. 检查 Xcode / Command Line Tools 路径
+xcode-select-p
+
+
+5. 查看支持的 C 语言标准（如 C11 / C17 / C23）
+echo '' | clang -x c - -dM -E | grep -i stdc
+
+************************************************
+#define __GNUC_STDC_INLINE__ 1
+#define __STDC_HOSTED__ 1
+#define __STDC_NO_THREADS__ 1
+#define __STDC_UTF_16__ 1
+#define __STDC_UTF_32__ 1
+#define __STDC_VERSION__ 201710L
+#define __STDC__ 1
+************************************************
+各条宏定义的具体含义如下：
+• __STDC_VERSION__ 201710L：当前默认的 C 语言标准版本。常见对应值：
+	• 199901L = C99
+	• 201112L = C11
+	• 201710L = C17（也就是你当前的默认标准）
+	• 202311L = C23
+• __STDC__ 1：确认编译器符合 ISO C 标准。
+• __STDC_HOSTED__ 1：表示当前是“宿主环境”（Hosted Environment），即有完整的操作系统和标准库支持（对应无操作系统的裸机/内核开发则是 0，即 Freestanding）。
+• __STDC_NO_THREADS__ 1：表示标准库默认未提供 C11 原生的 <threads.h> 多线程头文件（macOS 上通常使用 POSIX 线程 <pthread.h>）。
+• __STDC_UTF_16__ 1 / __STDC_UTF_32__ 1：支持 char16_t（UTF-16）和 char32_t（UTF-32）字符编码
+
+
+6. 查看支持的 -std 参数列表（故意传一个错的值，编译器会列出所有合法选项）
+clang -std=invalid -x c -c /dev/null
+
+***********************************************************************************
+note: use 'c89', 'c90', or 'iso9899:1990' for 'ISO C 1990' standard
+note: use 'iso9899:199409' for 'ISO C 1990 with amendment 1' standard
+note: use 'gnu89' or 'gnu90' for 'ISO C 1990 with GNU extensions' standard
+note: use 'c99' or 'iso9899:1999' for 'ISO C 1999' standard
+note: use 'gnu99' for 'ISO C 1999 with GNU extensions' standard
+note: use 'c11' or 'iso9899:2011' for 'ISO C 2011' standard
+note: use 'gnu11' for 'ISO C 2011 with GNU extensions' standard
+note: use 'c17', 'iso9899:2017', 'c18', or 'iso9899:2018' for 'ISO C 2017' standard
+note: use 'gnu17' or 'gnu18' for 'ISO C 2017 with GNU extensions' standard
+note: use 'c2x' for 'Working Draft for ISO C2x' standard
+note: use 'gnu2x' for 'Working Draft for ISO C2x with GNU extensions' standard
+***********************************************************************************
+
+
+7. 练习时的推荐用法
+• 跑 K&R 书里的老代码：可以用 clang -std=c89 -Wall -Wextra main.c 体验最原汁原味的严格
+  检查（注意老式无返回值 main() 在现代 Clang 下即便开 -std=c89 也可能会报警告，这是正常现象）。
+• 日常练习与写新代码：直接用默认的 clang -Wall -Wextra main.c（即 C17）即可。
