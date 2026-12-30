@@ -1,0 +1,13 @@
+a = make(struct {
+	A int64,
+	B float64
+})
+println(a)
+
+a.A = 1
+println(a)
+println(a.A)
+
+a.B = 2.5
+println(a)
+println(a.B)

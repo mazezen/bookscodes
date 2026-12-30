@@ -1,0 +1,42 @@
+a = []interface{1, 2}
+println(a)
+
+// this automatically appends to array
+a += 3
+println(a)
+
+a = []interface{}
+// this automatically appends to array
+a[0] = 1
+println(a)
+
+println("")
+
+a = []interface{}
+// this would give an index out of range error
+// a[1] = 1
+
+a = []interface{1, 2}
+b = []interface{3, 4}
+c = a + b
+println(c)
+
+c = []interface{1, 2} + []interface{3, 4}
+println(c)
+
+println("")
+
+c = []interface{a} + []interface{b}
+println(c)
+
+println("")
+
+
+a = []interface{1, 2}
+
+println(len(a))
+
+println(a[1])
+
+a = [1, 2]
+println(a)

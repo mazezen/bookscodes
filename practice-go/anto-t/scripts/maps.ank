@@ -1,0 +1,34 @@
+a = map[interface]interface{}
+println(a)
+
+a.b = 1
+println(a)
+println(a.b)
+
+
+a["b"] = 2
+println(a["b"])
+println(len(a))
+
+println("")
+
+b, ok = a["b"]
+println(b)
+println(ok)
+
+delete(a, "b")
+
+_, ok = a["b"]
+println(ok)
+
+println("")
+
+a = {}
+println(a)
+
+a.b = 1
+println(a)
+println(a.b)
+
+a["b"] = 2
+println(a["b"])

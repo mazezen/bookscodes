@@ -1,0 +1,8 @@
+# sleep for 10 seconds
+for i = 0; i < 10000; i++ {
+    sleep()
+}
+
+
+# the context should cancel before printing the next line
+println("this line should not be printed")

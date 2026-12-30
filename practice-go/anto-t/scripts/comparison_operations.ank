@@ -1,0 +1,19 @@
+a = nil == nil
+println(a)
+
+a = 1 == 1.0
+println(a)
+
+a = !true
+println(a)
+
+println("")
+
+a = 1 < 2
+println(a)
+
+a = 1 == 2 && 1 == 2
+println(a)
+
+a = 1 == 2 || 1 == 1
+println(a)

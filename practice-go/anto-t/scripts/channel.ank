@@ -1,0 +1,9 @@
+a = make(chan string, 1)
+a <- 'a'
+println(<-a)
+
+a = make(chan string)
+go func() {
+    a <- 'a'
+}()
+println(<-a)
