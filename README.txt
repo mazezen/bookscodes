@@ -1,7 +1,7 @@
 BOOKS CODES
 
 *******************************************************
-* Codes collection in books.                          *
+* code collection in books and github and etc.        *
 * Each folder has its own README                      *
 *******************************************************
 
